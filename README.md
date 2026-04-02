@@ -1,22 +1,18 @@
-# 🏥 Healthcare Patient Risk Analysis
+# Healthcare Patient Risk Analysis
 
-## 📌 Overview
+##  Overview
 
 This project focuses on analyzing healthcare patient data to predict test results and generate AI-based medical recommendations.
 It demonstrates a complete machine learning pipeline including data preprocessing, exploratory data analysis (EDA), model building, anomaly detection, and AI-style recommendation generation.
 
----
-
-## 🎯 Objectives
+## Objectives
 
 * Perform data cleaning and exploratory data analysis
 * Build machine learning models to predict patient test results
 * Detect anomalies in billing data
 * Generate AI-based doctor recommendations
 
----
-
-## 📂 Dataset Description
+## Dataset Description
 
 The dataset contains healthcare-related information of patients, including demographic details, medical conditions, hospital data, and billing information.
 
@@ -38,9 +34,7 @@ The dataset contains healthcare-related information of patients, including demog
 * Medication – Prescribed medication
 * Test Results – Target variable (Normal, Abnormal, Inconclusive)
 
----
-
-## 🧹 Data Preprocessing
+## Data Preprocessing
 
 * Removed irrelevant columns (Name, Doctor, Hospital, dates)
 * Checked and removed duplicate records
@@ -48,9 +42,7 @@ The dataset contains healthcare-related information of patients, including demog
 * Encoded categorical features using Label Encoding
 * Performed outlier detection using IQR method
 
----
-
-## 📊 Task 1: Exploratory Data Analysis
+## Task 1: Exploratory Data Analysis
 
 * Analyzed distributions of Age, Billing Amount, and Room Number
 * Visualized frequency of:
@@ -60,9 +52,7 @@ The dataset contains healthcare-related information of patients, including demog
   * Medication
 * Observed that the dataset is well-balanced with no major outliers
 
----
-
-## 🤖 Task 2: Supervised Learning
+## Task 2: Supervised Learning
 
 ### Model Comparison
 
@@ -91,9 +81,7 @@ Bagging Classifier was selected as the final model as it achieved the highest ac
 
 The moderate accuracy indicates overlapping patterns in the dataset, making classification challenging.
 
----
-
-## ⚠️ Task 3: Anomaly Detection
+## Task 3: Anomaly Detection
 
 ### Methodology
 
@@ -107,9 +95,7 @@ No significant anomalies were detected.
 
 This indicates that billing values are consistently distributed without extreme deviations.
 
----
-
-## 🧠 Task 4: AI Doctor Recommendation
+## Task 4: AI Doctor Recommendation
 
 ### Objective
 
@@ -135,18 +121,15 @@ Patient shows abnormal results related to Obesity. Immediate medical attention i
 
 This demonstrates how machine learning predictions can be transformed into actionable healthcare advice.
 
----
-
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * Pandas, NumPy
 * Matplotlib, Seaborn
 * Scikit-learn
 
----
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone the repository:
 git clone https://github.com/harshini-1121/Healthcare-Patient-Risk-Analysis.git
@@ -162,15 +145,12 @@ analysis.ipynb
 
 5. Run all cells
 
-
-## 📌 Conclusion
+## Conclusion
 
 This project demonstrates a complete end-to-end machine learning workflow in healthcare analytics.
 It shows how predictive models can be combined with rule-based logic to generate meaningful recommendations.
 
----
-
-## 🚀 Future Improvements
+##  Future Improvements
 
 * Improve model accuracy using advanced feature engineering
 * Apply hyperparameter tuning in depth
